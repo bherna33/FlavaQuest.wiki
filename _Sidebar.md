@@ -1,12 +1,10 @@
 ## Overview
 
-* [Introduction](./Overview/Home.md)
-* Features
+* [Introduction](./Overview/Introduction.md)
 
 ## Getting Started
 
-* Installation Guide
-* Running the Project
+* [Installation Guide](./GettingStarted/Installation.md)
 * Folder Structure
 
 ## Documentation
