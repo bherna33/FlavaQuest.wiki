@@ -1,10 +1,10 @@
 ## Overview
 
-* [Introduction](./Overview/Introduction)
+* [Introduction](Introduction)
 
 ## Getting Started
 
-* [Installation Guide](./GettingStarted/Installation)
+* [Installation Guide](Installation)
 * Folder Structure
 
 ## Documentation
