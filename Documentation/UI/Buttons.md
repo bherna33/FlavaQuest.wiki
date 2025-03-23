@@ -24,7 +24,7 @@ This button is a basic touchable button with text, customizable styles, and hapt
 #### **Example Usage**
 
 ```tsx
-import { Button } from "@/components/UI/Button";
+import { Button } from "@/components/UI";
 
 <Button
   title="Click Me"
@@ -50,7 +50,7 @@ This button navigates to a specific route using `expo-router` and displays text.
 #### **Example Usage**
 
 ```tsx
-import { RouteButton } from "@/components/UI/Button";
+import { RouteButton } from "@/components/UI";
 
 <RouteButton route="/home" text="Go to Home" />
 ```
@@ -72,7 +72,7 @@ This button displays an icon and executes an action when pressed.
 #### **Example Usage**
 
 ```tsx
-import { IconButton } from "@/components/UI/Button";
+import { IconButton } from "@/components/UI";
 import { FontAwesome } from "@expo/vector-icons";
 
 <IconButton
@@ -96,7 +96,7 @@ Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light);
 
 ---
 
-## **Best Practices**
+## Best Practices
 
 - Use `Button` for general actions (e.g., submitting forms, confirming actions).
 - Use `RouteButton` for navigation-related actions.
