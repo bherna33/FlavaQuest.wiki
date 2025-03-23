@@ -10,6 +10,6 @@
 
 ### 📂 Documentation
 
-* Frontend Architecture
+* [Frontend Architecture](Frontend-Architecture)
 
-### 🤔 [FAQ](FAQ)
+### 🤔 [FAQs](FAQs)
