@@ -3,9 +3,8 @@ To get started contributing to this app you will need a few things first. Here a
 
 
 1. Install the latest version of [Node.js](https://nodejs.org/en).
-1. Use text editor of your choice. I suggest [VSCode](https://code.visualstudio.com/). All examples moving forward will be shown on VSCode.
 1. Fork the project and open it up in your editor of choice.
-1. Open up the terminal by pressing ``ctrl + ` `` on **VS Code** and run the following commands.
+1. Open up the terminal and run the following commands.
     ```
     cd FlavaQuest
     npm install

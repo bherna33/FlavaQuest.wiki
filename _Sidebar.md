@@ -1,12 +1,15 @@
-## Overview
+### 📖 Overview
 
 * [Introduction](Introduction)
 
-## Getting Started
+### 🛠 Getting Started
 
 * [Installation Guide](Installation)
-* Folder Structure
+* [Folder Structure](Project-Folder-Structure)
+* [Contribution Guide](Contribution-Guide)
 
-## Documentation
+### 📂 Documentation
 
 * Frontend Architecture
+
+### 🤔 [FAQ](FAQ)
