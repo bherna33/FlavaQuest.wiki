@@ -1,10 +1,10 @@
 ## Overview
 
-* [Introduction](//Overview/Introduction.md)
+* [Introduction](./Overview/Introduction)
 
 ## Getting Started
 
-* [Installation Guide](//GettingStarted/Installation.md)
+* [Installation Guide](./GettingStarted/Installation)
 * Folder Structure
 
 ## Documentation
