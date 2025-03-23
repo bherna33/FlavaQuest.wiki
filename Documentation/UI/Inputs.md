@@ -37,7 +37,7 @@ The `SearchBar.tsx` file defines a simple search input field.
 ### SearchBar (`SearchBar`)
 A minimalistic search input component.
 
-#### **🛠 Props**
+#### Props
 | Prop         | Type     | Description |
 |-------------|---------|-------------|
 | `placeholder` | `string` | Placeholder text for the search bar. |
